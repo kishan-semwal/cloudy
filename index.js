@@ -1,14 +1,14 @@
 function getWeather()
 {
     const city =document.getElementById("cityinput").value;
-
+    const API_KEY="HBCABCJAS";
     console.log(city);
     const resultdiv= document.getElementById("resultdiv"); 
 
     if(!city){
         alert("Please enter a valid city")
     }
-    fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=your_api_key`).then(res=>{
+    fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${API_KEY}`).then(res=>{
         if(!res.ok)//error hoga 404 yaa
         {
             throw new Error("city not found");
