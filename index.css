@@ -1,0 +1,54 @@
+body{
+    background-image: url("https://images.pexels.com/photos/33545/sunrise-phu-quoc-island-ocean.jpg?cs=srgb&dl=pexels-pixabay-33545.jpg&fm=jpg");
+    background-size: cover;
+    height: 100vh;
+    background-position: center;
+}
+header{
+    
+    height:20vh;
+    
+}
+main{
+    height:3vh;
+    
+}
+article{
+    height: 77vh;
+ 
+}
+
+#nav
+{
+   
+    
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    border: 2px black solid;
+    
+}
+
+#content
+{
+    border: 2px black solid;
+    padding: 1rem;
+    
+    display: flex;
+    justify-content: center;
+    
+}
+#resultdiv
+{
+   
+    border: 2px black solid;
+   
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+
+
+}
